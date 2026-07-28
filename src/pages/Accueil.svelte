@@ -110,7 +110,7 @@
     </button>
     <p class="ff-modal-title">Invitez & gagnez un bonus</p>
     <div class="ff-modal-body">
-      <p>Partagez ce lien et recevez 5% de commission sur le premier achat de pack de chaque filleul.</p>
+      <p>Partagez ce lien et recevez 10% de commission sur le premier achat de pack de chaque filleul.</p>
       <div class="ff-ref-link">{dashboard?.parrainage_link}</div>
     </div>
     <button type="button" class="ff-btn ff-btn-success" on:click={copyReferral}>
